@@ -1,5 +1,3 @@
-
-
 ---
 theme: seriph
 title: Python Basics - Chapter 7
