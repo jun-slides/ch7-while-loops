@@ -10,7 +10,7 @@ A math quiz that asks random arithmetic questions (addition, subtraction, multip
   <iframe
     v-if="$clicks >= 1"
     src="https://trinket.strivemath.org/embed/python3/85a664f59835?outputOnly=true&runOption=run&start=result"
-    class="w-full h-80 rounded-lg border border-gray-500/40 mt-6"
+    class="w-full h-90 rounded-lg border border-gray-500/40 mt-6"
   ></iframe>
 </div>
 
@@ -36,24 +36,14 @@ zoom: 0.9
 
 ---
 layout: quote
-zoom: 0.62
+zoom: 0.55
 ---
 
 # Solution
 
 ````md magic-move {lines:true}
+
 ```python {*}
-import random
-```
-
-```python {3-4}
-import random
-
-score = 0
-lives = 3
-```
-
-```python {6-8}
 import random
 
 score = 0

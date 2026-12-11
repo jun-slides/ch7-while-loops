@@ -6,7 +6,7 @@ layout: quote
 
 A **while** loop repeats code **as long as a condition is True**:
 
-```python {*|3|4|5|3}
+```python
 count = 1
 
 while count <= 5:
@@ -14,14 +14,14 @@ while count <= 5:
     count += 1
 ```
 
+<v-click>
 
----
-layout: quote
----
+**How a while loop works**
 
-# How a while loop works
+</v-click>
 
 <v-clicks>
+
 
 1. Check the condition: `count <= 5`. Is it True?
 2. If True: run the indented code
@@ -32,21 +32,22 @@ layout: quote
 
 <v-click>
 
-Something inside the loop must eventually make the condition False! If nothing changes, the loop runs forever. This is called an **infinite loop**.
+*Something inside the loop must eventually make the condition False! If nothing changes, the loop runs forever. This is called an **infinite loop**.*
 
 </v-click>
 
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
-# Tracing the first check
+# Tracing the while loop
 
-The first time through, `count` is `1`:
+Follow `count` as the loop runs until the condition becomes `False`:
 
-````md magic-move {lines:true}
-```python {*|3}
+````md magic-move {lines:true, duration:450}
+```python {*|1}
 count = 1
 
 while count <= 5:
@@ -54,8 +55,16 @@ while count <= 5:
     count += 1
 ```
 
+```python {1|3}
+count = 1     # count: 1
+
+while count <= 5:
+    print(count)
+    count += 1
+```
+
 ```python {3}
-count = 1
+count = 1     # count: 1
 
 while 1 <= 5:
     print(count)
@@ -63,27 +72,419 @@ while 1 <= 5:
 ```
 
 ```python {3|4}
-count = 1
+count = 1     # count: 1
 
 while True:
     print(count)
     count += 1
 ```
 
-```python {4|5}
-count = 1
+```python {4}
+count = 1     # count: 1
 
 while True:
-    print(count)   # 1
+    print(1)
+    count += 1
+```
+
+```python {4}
+count = 1     # count: 1
+
+while True:
+    print(1)   # 1
+    count += 1
+```
+
+```python {4|5}
+count = 1     # count: 1
+
+while True:
+    print(count)
     count += 1
 ```
 
 ```python {5}
-count = 1
+count = 1     # count: 1
 
 while True:
-    print(count)   # 1
-    count += 1   # count is now 2
+    print(count)
+    count = 1 + 1
+```
+
+```python {5}
+count = 1     # count: 1
+
+while True:
+    print(count)
+    count = 2
+```
+
+```python {1,5}
+count = 1     # count: 2
+
+while True:
+    print(count)
+    count = 2
+```
+
+```python {5|3}
+count = 1     # count: 2
+
+while True:
+    print(count)
+    count += 1
+```
+
+```python {3}
+count = 1     # count: 2
+
+while count <= 5:
+    print(count)
+    count += 1
+```
+
+```python {3}
+count = 1     # count: 2
+
+while 2 <= 5:
+    print(count)
+    count += 1
+```
+
+```python {3|4}
+count = 1     # count: 2
+
+while True:
+    print(count)
+    count += 1
+```
+
+```python {4}
+count = 1     # count: 2
+
+while True:
+    print(2)
+    count += 1
+```
+
+```python {4}
+count = 1     # count: 2
+
+while True:
+    print(2)   # 2
+    count += 1
+```
+
+```python {4|5}
+count = 1     # count: 2
+
+while True:
+    print(count)
+    count += 1
+```
+
+```python {5}
+count = 1     # count: 2
+
+while True:
+    print(count)
+    count = 2 + 1
+```
+
+```python {5}
+count = 1     # count: 2
+
+while True:
+    print(count)
+    count = 3
+```
+
+```python {1,5}
+count = 1     # count: 3
+
+while True:
+    print(count)
+    count = 3
+```
+
+```python {5|3}
+count = 1     # count: 3
+
+while True:
+    print(count)
+    count += 1
+```
+
+```python {3}
+count = 1     # count: 3
+
+while count <= 5:
+    print(count)
+    count += 1
+```
+
+```python {3}
+count = 1     # count: 3
+
+while 3 <= 5:
+    print(count)
+    count += 1
+```
+
+```python {3|4}
+count = 1     # count: 3
+
+while True:
+    print(count)
+    count += 1
+```
+
+```python {4}
+count = 1     # count: 3
+
+while True:
+    print(3)
+    count += 1
+```
+
+```python {4}
+count = 1     # count: 3
+
+while True:
+    print(3)   # 3
+    count += 1
+```
+
+```python {4|5}
+count = 1     # count: 3
+
+while True:
+    print(count)
+    count += 1
+```
+
+```python {5}
+count = 1     # count: 3
+
+while True:
+    print(count)
+    count = 3 + 1
+```
+
+```python {5}
+count = 1     # count: 3
+
+while True:
+    print(count)
+    count = 4
+```
+
+```python {1,5}
+count = 1     # count: 4
+
+while True:
+    print(count)
+    count = 4
+```
+
+```python {5|3}
+count = 1     # count: 4
+
+while True:
+    print(count)
+    count += 1
+```
+
+```python {3}
+count = 1     # count: 4
+
+while count <= 5:
+    print(count)
+    count += 1
+```
+
+```python {3}
+count = 1     # count: 4
+
+while 4 <= 5:
+    print(count)
+    count += 1
+```
+
+```python {3|4}
+count = 1     # count: 4
+
+while True:
+    print(count)
+    count += 1
+```
+
+```python {4}
+count = 1     # count: 4
+
+while True:
+    print(4)
+    count += 1
+```
+
+```python {4}
+count = 1     # count: 4
+
+while True:
+    print(4)   # 4
+    count += 1
+```
+
+```python {4|5}
+count = 1     # count: 4
+
+while True:
+    print(count)
+    count += 1
+```
+
+```python {5}
+count = 1     # count: 4
+
+while True:
+    print(count)
+    count = 4 + 1
+```
+
+```python {5}
+count = 1     # count: 4
+
+while True:
+    print(count)
+    count = 5
+```
+
+```python {1,5}
+count = 1     # count: 5
+
+while True:
+    print(count)
+    count = 5
+```
+
+```python {5|3}
+count = 1     # count: 5
+
+while True:
+    print(count)
+    count += 1
+```
+
+```python {3}
+count = 1     # count: 5
+
+while count <= 5:
+    print(count)
+    count += 1
+```
+
+```python {3}
+count = 1     # count: 5
+
+while 5 <= 5:
+    print(count)
+    count += 1
+```
+
+```python {3|4}
+count = 1     # count: 5
+
+while True:
+    print(count)
+    count += 1
+```
+
+```python {4}
+count = 1     # count: 5
+
+while True:
+    print(5)
+    count += 1
+```
+
+```python {4}
+count = 1     # count: 5
+
+while True:
+    print(5)   # 5
+    count += 1
+```
+
+```python {4|5}
+count = 1     # count: 5
+
+while True:
+    print(count)
+    count += 1
+```
+
+```python {5}
+count = 1     # count: 5
+
+while True:
+    print(count)
+    count = 5 + 1
+```
+
+```python {5}
+count = 1     # count: 5
+
+while True:
+    print(count)
+    count = 6
+```
+
+```python {1,5}
+count = 1     # count: 6
+
+while True:
+    print(count)
+    count = 6
+```
+
+```python {5|3}
+count = 1     # count: 6
+
+while True:
+    print(count)
+    count += 1
+```
+
+```python {3}
+count = 1     # count: 6
+
+while count <= 5:
+    print(count)
+    count += 1
+```
+
+```python {3}
+count = 1     # count: 6
+
+while 6 <= 5:
+    print(count)
+    count += 1
+```
+
+```python {3}
+count = 1     # count: 6
+
+while False:
+    print(count)
+    count += 1
+```
+
+```python {3}
+count = 1     # count: 6
+
+while False:     # condition is False, loop ends
+    print(count)
+    count += 1
 ```
 
 ```python {*}
@@ -93,12 +494,10 @@ while count <= 5:
     print(count)
     count += 1
 ```
-
 ````
-
-
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # For vs while
@@ -116,15 +515,3 @@ while i < 5:
 ```
 
 
----
-layout: quote
----
-
-# Rule of thumb
-
-<v-clicks>
-
-- Use `for` when iterating through a list or a known range
-- Use `while` when you don't know how many times (wait until a condition changes)
-
-</v-clicks>

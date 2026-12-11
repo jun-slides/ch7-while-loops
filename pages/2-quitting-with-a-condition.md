@@ -4,7 +4,36 @@ layout: quote
 
 # Quitting with a condition
 
-The most natural way to loop until the user is done is to put the quit condition right in the `while` statement:
+Keep running the code until the user types `quit`
+
+<div v-click>
+  <iframe
+    v-if="$clicks >= 1"
+    src="https://trinket.strivemath.org/embed/python3/d6e340b265ce?outputOnly=true&runOption=run&start=result"
+    class="w-full h-80 rounded-lg border border-gray-500/40 mt-6"
+  ></iframe>
+</div>
+
+---
+layout: quote
+---
+
+**Code**
+
+
+````md magic-move {lines:true}
+```python
+message = input("Type something, Enter 'quit' to end the program: ")
+
+```
+
+
+```python
+message = input("Type something, Enter 'quit' to end the program: ")
+
+while message != 'quit':
+```
+
 
 ```python
 message = input("Type something, Enter 'quit' to end the program: ")
@@ -13,13 +42,13 @@ while message != 'quit':
     print(message)
     message = input("Type something, Enter 'quit' to end the program: ")
 ```
+````
 
+<v-click>
 
----
-layout: quote
----
+**How it works**
 
-# How it works
+</v-click>
 
 <v-clicks>
 
@@ -29,92 +58,3 @@ layout: quote
 
 </v-clicks>
 
-<v-click>
-
-[QUESTION] What if you removed the `if message != 'quit':` check before printing — what would happen?
-
-</v-click>
-
-
----
-layout: quote
----
-
-# Tracing the quit
-
-Say the user types `hi`, then `quit`:
-
-````md magic-move {lines:true}
-```python {*|1}
-message = input("Type something, Enter 'quit' to end the program: ")
-
-while message != 'quit':
-    print(message)
-    message = input("Type something, Enter 'quit' to end the program: ")
-```
-
-```python {1|3}
-message = 'hi'
-
-while message != 'quit':
-    print(message)
-    message = input("Type something, Enter 'quit' to end the program: ")
-```
-
-```python {3}
-message = 'hi'
-
-while 'hi' != 'quit':
-    print(message)
-    message = input("Type something, Enter 'quit' to end the program: ")
-```
-
-```python {3|4}
-message = 'hi'
-
-while True:
-    print(message)
-    message = input("Type something, Enter 'quit' to end the program: ")
-```
-
-```python {4|5}
-message = 'hi'
-
-while True:
-    print('hi')   # hi
-    message = input("Type something, Enter 'quit' to end the program: ")
-```
-
-```python {5|3}
-message = 'hi'
-
-while True:
-    print('hi')   # hi
-    message = 'quit'
-```
-
-```python {3}
-message = 'hi'
-
-while 'quit' != 'quit':
-    print('hi')   # hi
-    message = 'quit'
-```
-
-```python {3}
-message = 'hi'
-
-while False:
-    print('hi')   # hi
-    message = 'quit'
-```
-
-```python {*}
-message = input("Type something, Enter 'quit' to end the program: ")
-
-while message != 'quit':
-    print(message)
-    message = input("Type something, Enter 'quit' to end the program: ")
-```
-
-````

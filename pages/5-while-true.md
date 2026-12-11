@@ -19,7 +19,6 @@ while active:
 
 # Pattern 3: while True + break — useful when the exit condition is mid-loop
 while True:
-    pass
     if something:
         break
 ```
@@ -31,10 +30,8 @@ layout: quote
 
 # When while True is the right choice
 
-<v-clicks>
 
 - The exit condition is in the middle of the loop, not at the top
 - Multiple different conditions could stop the loop
 - Input validation loops (ask, check, ask again) fit naturally here
 
-</v-clicks>

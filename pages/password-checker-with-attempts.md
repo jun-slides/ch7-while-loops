@@ -17,7 +17,6 @@ Gives the user 3 attempts to enter the correct password. Uses a while loop to co
 
 ---
 layout: quote
-zoom: 0.9
 ---
 
 # Instructions
@@ -33,40 +32,6 @@ zoom: 0.9
 
 </v-clicks>
 
-
----
-layout: quote
----
-
-# Expected output 1
-
-Correct guess on attempt 2:
-
-```text
-Attempt 1/3 - Enter password: hello
-Wrong password.
-Attempt 2/3 - Enter password: python123
-Access granted! ✅
-```
-
-
----
-layout: quote
----
-
-# Expected output 2
-
-Locked out:
-
-```text
-Attempt 1/3 - Enter password: abc
-Wrong password.
-Attempt 2/3 - Enter password: xyz
-Wrong password.
-Attempt 3/3 - Enter password: nope
-Wrong password.
-Too many failed attempts. Locked out! 🔒
-```
 
 
 ---
@@ -94,7 +59,6 @@ print(f"The correct password is: {secret_password}\n")
 
 ---
 layout: quote
-zoom: 0.9
 ---
 
 # Solution
@@ -181,13 +145,6 @@ if not logged_in:
 ````
 
 
----
-layout: quote
----
-
-# Your turn
-
-[TRY IT] Try to guess the password (it's right there in the code!).
 
 <v-click>
 

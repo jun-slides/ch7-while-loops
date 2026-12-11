@@ -102,12 +102,8 @@ layout: quote
 
 # When to use break
 
-<v-clicks>
-
 - When the exit condition is checked in the middle of the loop
 - When input validation needs to run before you can evaluate the condition
-
-</v-clicks>
 
 
 ---
@@ -116,7 +112,7 @@ layout: quote
 
 # continue: skip and keep going
 
-While `break` exits the loop entirely, `continue` skips the rest of the current iteration and jumps back to the top:
+`continue` skips the rest of the current iteration and jumps back to the top:
 
 ```python {*|4|5|6|3}
 count = 0

@@ -32,37 +32,6 @@ layout: quote
 </v-clicks>
 
 
----
-layout: quote
----
-
-# Expected output
-
-```text
-Type something (or 'quit' to exit)
-> 
-> hello
-You typed: hello
-> QUIT
-Bye bye!
-```
-
-
----
-layout: quote
----
-
-# Starting code
-
-```python
-print("Type something (or 'quit' to exit)")
-
-while True:
-    user_input = input("> ")
-
-    # TODO: If not empty — echo back the input
-    # TODO: If 'quit' (case-insensitive) — print goodbye and break
-```
 
 
 ---
@@ -71,30 +40,8 @@ layout: quote
 
 # Solution
 
-````md magic-move {lines:true}
-```python {*}
-print("Type something (or 'quit' to exit)")
-```
 
-```python {3-4}
-print("Type something (or 'quit' to exit)")
-
-while True:
-    user_input = input("> ")
-```
-
-```python {6-8}
-print("Type something (or 'quit' to exit)")
-
-while True:
-    user_input = input("> ")
-
-    if user_input.lower() == "quit":
-        print("Bye bye!")
-        break
-```
-
-```python {10-11}
+```python 
 print("Type something (or 'quit' to exit)")
 
 while True:
@@ -107,21 +54,6 @@ while True:
     if user_input:
         print(f"You typed: {user_input}")
 ```
-
-```python {*}
-print("Type something (or 'quit' to exit)")
-
-while True:
-    user_input = input("> ")
-
-    if user_input.lower() == "quit":
-        print("Bye bye!")
-        break
-
-    if user_input:
-        print(f"You typed: {user_input}")
-```
-````
 
 
 ---
@@ -246,12 +178,3 @@ while True:
 ```
 
 ````
-
-
----
-layout: quote
----
-
-# Your turn
-
-[QUESTION] What does `if user_input:` actually check? Why does a non-empty string make it True?

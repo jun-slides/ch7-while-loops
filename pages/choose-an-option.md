@@ -32,109 +32,17 @@ layout: quote
 </v-clicks>
 
 
----
-layout: quote
----
 
-# Expected output 1
-
-```text
-Choose a difficulty: easy, medium, hard
-Your choice: EASY
-
-You chose: easy
-```
 
 
 ---
 layout: quote
----
-
-# Expected output 2
-
-```text
-Choose a difficulty: easy, medium, hard
-Your choice: extreme
-Invalid choice. Options are: easy, medium, hard
-Your choice: hard
-
-You chose: hard
-```
-
-
----
-layout: quote
----
-
-# Starting code
-
-```python
-options = ["easy", "medium", "hard"]
-
-print(f"Choose a difficulty: {', '.join(options)}")
-
-# TODO: create a while True loop and then ask for input 
-
-    # TODO: If choice is in options — break
-    # TODO: Otherwise — print the valid options and ask again
-
-print(f"\nYou chose: {choice}")
-```
-
-
----
-layout: quote
+zoom: 1.1
 ---
 
 # Solution
 
-````md magic-move {lines:true}
-```python {*}
-options = ["easy", "medium", "hard"]
-```
-
-```python {3}
-options = ["easy", "medium", "hard"]
-
-print(f"Choose a difficulty: {', '.join(options)}")
-```
-
-```python {5-6}
-options = ["easy", "medium", "hard"]
-
-print(f"Choose a difficulty: {', '.join(options)}")
-
-while True:
-    choice = input("Your choice: ").lower()
-```
-
-```python {8-9}
-options = ["easy", "medium", "hard"]
-
-print(f"Choose a difficulty: {', '.join(options)}")
-
-while True:
-    choice = input("Your choice: ").lower()
-
-    if choice in options:
-        break
-```
-
-```python {11}
-options = ["easy", "medium", "hard"]
-
-print(f"Choose a difficulty: {', '.join(options)}")
-
-while True:
-    choice = input("Your choice: ").lower()
-
-    if choice in options:
-        break
-
-    print(f"Invalid choice. Options are: {', '.join(options)}")
-```
-
-```python {13}
+```python 
 options = ["easy", "medium", "hard"]
 
 print(f"Choose a difficulty: {', '.join(options)}")
@@ -149,23 +57,6 @@ while True:
 
 print(f"\nYou chose: {choice}")
 ```
-
-```python {*}
-options = ["easy", "medium", "hard"]
-
-print(f"Choose a difficulty: {', '.join(options)}")
-
-while True:
-    choice = input("Your choice: ").lower()
-
-    if choice in options:
-        break
-
-    print(f"Invalid choice. Options are: {', '.join(options)}")
-
-print(f"\nYou chose: {choice}")
-```
-````
 
 
 ---
@@ -290,18 +181,3 @@ print(f"\nYou chose: {choice}")
 ```
 
 ````
-
-
----
-layout: quote
----
-
-# Your turn
-
-[TRY IT] Try invalid options, mixed case, and then a valid choice.
-
-<v-click>
-
-[MODIFY] Store the valid options in a variable so you only have to update one place if the options change.
-
-</v-click>

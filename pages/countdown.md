@@ -21,20 +21,19 @@ layout: quote
 
 # Instructions
 
-<v-clicks>
+<v-click>
 
 1. Ask for the number to count down from.
 2. count down using a while loop
 3. finally print Blast off!
 
-</v-clicks>
+</v-click>
 
+<br>
 
----
-layout: quote
----
+<v-click>
 
-# Expected output
+**Expected output**
 
 ```text
 Count down from: 5
@@ -46,14 +45,18 @@ Count down from: 5
 Blast off!
 ```
 
+</v-click>
 
 ---
 layout: quote
 ---
 
-# Starting code
+# Exercise: Countdown
 
-```python
+
+**Starting code**
+
+```python {lines:true}
 # Step 1: Ask for a starting number
 start = int(input("Count down from: "))
 
@@ -63,27 +66,12 @@ start = int(input("Count down from: "))
 # Step 3: Print "Blast off!" after the loop
 ```
 
+<v-click>
 
----
-layout: quote
----
+**Solution**
 
-# Solution
 
-````md magic-move {lines:true}
-```python {*}
-start = int(input("Count down from: "))
-```
-
-```python {3-5}
-start = int(input("Count down from: "))
-
-while start > 0:
-    print(start)
-    start -= 1
-```
-
-```python {7}
+```python {lines:true}
 start = int(input("Count down from: "))
 
 while start > 0:
@@ -93,154 +81,11 @@ while start > 0:
 print("Blast off!")
 ```
 
-```python {*}
-start = int(input("Count down from: "))
-
-while start > 0:
-    print(start)
-    start -= 1
-
-print("Blast off!")
-```
-````
+</v-click>
 
 
----
-layout: quote
----
+<v-click>
 
-# How the countdown works
+[QUESTION] how do make it so that it prints one number every second?
 
-Say the user types `1`:
-
-````md magic-move {lines:true}
-```python {*|1}
-start = int(input("Count down from: "))
-
-while start > 0:
-    print(start)
-    start -= 1
-
-print("Blast off!")
-```
-
-```python {1}
-start = int('1')
-
-while start > 0:
-    print(start)
-    start -= 1
-
-print("Blast off!")
-```
-
-```python {1|3}
-start = 1
-
-while start > 0:
-    print(start)
-    start -= 1
-
-print("Blast off!")
-```
-
-```python {3}
-start = 1
-
-while 1 > 0:
-    print(start)
-    start -= 1
-
-print("Blast off!")
-```
-
-```python {3|4}
-start = 1
-
-while True:
-    print(start)
-    start -= 1
-
-print("Blast off!")
-```
-
-```python {4|5}
-start = 1
-
-while True:
-    print(1)   # 1
-    start -= 1
-
-print("Blast off!")
-```
-
-```python {5}
-start = 1
-
-while True:
-    print(1)   # 1
-    start = 1 - 1
-
-print("Blast off!")
-```
-
-```python {5|3}
-start = 1
-
-while True:
-    print(1)   # 1
-    start = 0
-
-print("Blast off!")
-```
-
-```python {3}
-start = 1
-
-while 0 > 0:
-    print(1)   # 1
-    start = 0
-
-print("Blast off!")
-```
-
-```python {3|7}
-start = 1
-
-while False:
-    print(1)   # 1
-    start = 0
-
-print("Blast off!")
-```
-
-```python {7}
-start = 1
-
-while False:
-    print(1)   # 1
-    start = 0
-
-print("Blast off!")   # Blast off!
-```
-
-```python {*}
-start = int(input("Count down from: "))
-
-while start > 0:
-    print(start)
-    start -= 1
-
-print("Blast off!")
-```
-
-````
-
-
----
-layout: quote
----
-
-# Your turn
-
-[TRY IT] Count down from 5 and 10.
+</v-click>

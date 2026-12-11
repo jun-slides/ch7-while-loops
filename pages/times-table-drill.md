@@ -60,7 +60,7 @@ print("Answer the multiplication questions!\n")
 
 ---
 layout: quote
-zoom: 0.7
+zoom: 0.8
 ---
 
 # Solution
@@ -233,11 +233,5 @@ print(f"\nFinal score: {score}/{total}")
 ```
 ````
 
-
----
-layout: quote
----
-
-# Your turn
 
 [MODIFY] Add input validation for both answer and asking again.

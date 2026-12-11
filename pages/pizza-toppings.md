@@ -4,7 +4,7 @@ layout: quote
 
 # Exercise: Pizza Toppings
 
-Keeps asking for pizza toppings and prints a confirmation for each one. Stops cleanly when the user types 'quit', using a condition in the `while` statement, not a `break`.
+Keeps asking for pizza toppings and prints a confirmation for each one. Stops cleanly when the user types 'quit'.
 
 <div v-click>
   <iframe
@@ -34,26 +34,13 @@ layout: quote
 layout: quote
 ---
 
-# Expected output
-
-```text
-Add a topping (or 'quit' to stop): pepperoni
-I am adding pepperoni to your pizza.
-Add a topping (or 'quit' to stop): mushrooms
-I am adding mushrooms to your pizza.
-Add a topping (or 'quit' to stop): quit
-```
-
-
----
-layout: quote
----
-
 # Solution
 
 ````md magic-move {lines:true}
 ```python {*}
 prompt = "Add a topping (or 'quit' to stop): "
+
+topping = input(prompt)
 ```
 
 ```python {3-6}
@@ -74,18 +61,3 @@ while topping != 'quit':
     topping = input(prompt)
 ```
 ````
-
-
----
-layout: quote
----
-
-# Your turn
-
-[TRY IT] Add a few toppings then type 'quit'.
-
-<v-click>
-
-[QUESTION] Why do we call `input(prompt)` twice, once before the loop and once at the end of the loop body?
-
-</v-click>

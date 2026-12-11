@@ -7,32 +7,23 @@ layout: quote
 Practice writing the same loop three different ways: the three patterns you've just learned.
 
 
----
-layout: quote
----
 
-# Instructions
 
 Take the Pizza Toppings program and rewrite it three ways:
 
-<v-clicks>
 
 1. **Version 1**: use `while topping != 'quit':` (condition in the `while`)
 2. **Version 2**: use an `active` flag and `while active:`
 3. **Version 3**: use `while True:` with a `break` inside
 
-</v-clicks>
 
-<v-click>
 
 All three should behave identically.
 
-</v-click>
 
 
 ---
 layout: quote
-zoom: 0.8
 ---
 
 # Solution
@@ -124,11 +115,3 @@ while True:
 ```
 ````
 
-
----
-layout: quote
----
-
-# Your turn
-
-[QUESTION] Which version do you find most readable? Which would you reach for in a real program?
